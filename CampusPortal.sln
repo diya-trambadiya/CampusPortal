@@ -1,0 +1,22 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36221.1 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "CampusPortal", "CampusPortal.csproj", "{E8B09E26-9E53-47F9-8B7C-DA1A9A2D5C56}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{E8B09E26-9E53-47F9-8B7C-DA1A9A2D5C56}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{E8B09E26-9E53-47F9-8B7C-DA1A9A2D5C56}.Debug|Any CPU.Build.0 = Debug|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {4ECC2F5E-811B-4308-A004-46D44D6CBC8C}
+	EndGlobalSection
+EndGlobal
